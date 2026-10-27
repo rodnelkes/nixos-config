@@ -1,7 +1,9 @@
 { promise, ... }:
 
 {
-  inputs.nixpkgs.from = { parent }: parent.nixpkgs;
+  inputs = {
+    nixpkgs.from = { parent }: parent.nixpkgs;
+  };
 
   mutations = {
     "/nushell".sourceFiles = promise (

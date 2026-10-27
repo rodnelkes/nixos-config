@@ -2,8 +2,8 @@
 
 {
   inputs = {
-    mkWrapper.from = { root }: root.mkWrapper;
-    nixpkgs.from = { root }: root.nixpkgs;
+    mkWrapper.from = { parent }: parent.mkWrapper;
+    nixpkgs.from = { parent }: parent.nixpkgs;
   };
 
   options = {
