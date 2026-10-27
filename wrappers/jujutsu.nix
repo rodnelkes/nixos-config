@@ -1,6 +1,10 @@
 { types, promise, ... }@adios:
 
 {
+  inputs = {
+    mkWrapper.from = { parent }: parent.mkWrapper;
+  };
+
   options = {
     settings = {
       mergeFunc = adios.lib.merge.attrs.recursively;
@@ -38,14 +42,14 @@
     );
   };
 
-  result = promise (
+  inputs.mkWrapper.options = promise (
     { options, inputs }:
     let
       inherit (inputs.nixpkgs.pkgs) formats;
       inherit (inputs.nixpkgs.lib) makeBinPath;
       generator = formats.toml { };
     in
-    inputs.mkWrapper {
+    {
       inherit (options) package;
       extraPaths = [ options.git ];
       symlinks = {
@@ -70,4 +74,6 @@
       };
     }
   );
+
+  result = promise ({ results }: results.mkWrapper);
 }

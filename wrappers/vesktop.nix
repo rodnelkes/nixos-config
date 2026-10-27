@@ -14,10 +14,12 @@
     };
   };
 
-  result = promise (
-    { options, inputs }:
-    inputs.mkWrapper {
+  inputs.mkWrapper.options = promise (
+    { options }:
+    {
       inherit (options) package;
     }
   );
+
+  result = promise ({ results }: results.mkWrapper);
 }

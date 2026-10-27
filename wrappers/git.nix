@@ -1,6 +1,10 @@
 { promise, ... }@adios:
 
 {
+  inputs = {
+    mkWrapper.from = { parent }: parent.mkWrapper;
+  };
+
   options = {
     settings = {
       mergeFunc = adios.lib.merge.attrs.recursively;
@@ -30,7 +34,7 @@
     );
   };
 
-  result = promise (
+  inputs.mkWrapper.options = promise (
     { options, inputs }:
     let
       inherit (builtins) concatStringsSep;
@@ -45,7 +49,7 @@
         else
           null;
     in
-    inputs.mkWrapper {
+    {
       inherit (options) package;
       symlinks = {
         "$out/git/config" = generator.generate "config" (
@@ -63,4 +67,6 @@
       };
     }
   );
+
+  result = promise ({ results }: results.mkWrapper);
 }
