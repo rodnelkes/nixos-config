@@ -30,21 +30,17 @@ in
 
     fileSystems.${persistentDevice}.neededForBoot = true;
 
-    boot.initrd.systemd = {
-      enable = true;
+    boot.initrd.systemd.services.btrfs-wipe = {
+      description = "Wipes BTRFS root subvolume";
 
-      services.btrfs-wipe = {
-        description = "Wipes BTRFS root subvolume";
+      after = [ "systemd-cryptsetup@crypted.service" ];
+      before = [ "sysroot.mount" ];
+      wantedBy = [ "initrd.target" ];
 
-        after = [ "systemd-cryptsetup@crypted.service" ];
-        before = [ "sysroot.mount" ];
-        wantedBy = [ "initrd.target" ];
+      unitConfig.DefaultDependencies = "no";
+      serviceConfig.Type = "oneshot";
 
-        unitConfig.DefaultDependencies = "no";
-        serviceConfig.Type = "oneshot";
-
-        script = readFile ./btrfs-wipe.sh;
-      };
+      script = readFile ./btrfs-wipe.sh;
     };
 
     persist = {
