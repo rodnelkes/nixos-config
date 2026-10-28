@@ -1,4 +1,4 @@
-{ promise, ... }@adios:
+{ promise, merge, ... }:
 
 {
   inputs = {
@@ -7,11 +7,11 @@
 
   options = {
     settings = {
-      mergeFunc = adios.lib.merge.attrs.recursively;
+      mergeFunc = merge.attrs.recursively;
       mutators = [ "/git" ];
     };
     ignoredPaths = {
-      mergeFunc = adios.lib.merge.lists.concat;
+      mergeFunc = merge.lists.concat;
       mutators = [ "/direnv" ];
     };
   };

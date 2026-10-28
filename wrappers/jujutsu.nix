@@ -1,4 +1,9 @@
-{ types, promise, ... }@adios:
+{
+  types,
+  promise,
+  merge,
+  ...
+}:
 
 {
   inputs = {
@@ -7,7 +12,7 @@
 
   options = {
     settings = {
-      mergeFunc = adios.lib.merge.attrs.recursively;
+      mergeFunc = merge.attrs.recursively;
       mutators = [
         "/jujutsu"
         "/neovim"

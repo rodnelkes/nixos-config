@@ -1,13 +1,13 @@
-adios:
+{ merge, ... }:
 
 {
   options = {
     settings = {
-      mergeFunc = adios.lib.merge.attrs.recursively;
+      mergeFunc = merge.attrs.recursively;
       mutators = [ "/gh" ];
     };
     hosts = {
-      mergeFunc = adios.lib.merge.attrs.recursively;
+      mergeFunc = merge.attrs.recursively;
       mutators = [ "/gh" ];
     };
   };
