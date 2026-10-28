@@ -30,7 +30,15 @@ in
   };
 
   persist.system.directories = mkIf bupkes.host.features.impermanence [
-    "/run/agenix"
-    "/run/agenix.d"
+    {
+      directory = "/run/agenix";
+      group = "keys";
+      mode = "0751";
+    }
+    {
+      directory = "/run/agenix.d";
+      group = "keys";
+      mode = "0751";
+    }
   ];
 }

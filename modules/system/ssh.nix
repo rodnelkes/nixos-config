@@ -57,7 +57,10 @@ in
 
   persist = mkIf bupkes.host.features.impermanence {
     system.files = [
-      "/etc/ssh/ssh_host_ed25519_key"
+      {
+        file = "/etc/ssh/ssh_host_ed25519_key";
+        mode = "0600";
+      }
       "/etc/ssh/ssh_host_ed25519_key.pub"
     ];
 

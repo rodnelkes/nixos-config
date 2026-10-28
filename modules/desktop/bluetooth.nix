@@ -6,6 +6,9 @@ in
   hardware.bluetooth.enable = true;
 
   persist.system.directories = mkIf bupkes.host.features.impermanence [
-    "/var/lib/bluetooth"
+    {
+      directory = "/var/lib/bluetooth";
+      mode = "0700";
+    }
   ];
 }

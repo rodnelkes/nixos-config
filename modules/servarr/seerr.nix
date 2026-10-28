@@ -33,7 +33,6 @@ in
       directory = "/var/lib/seerr";
       user = "root";
       group = "root";
-      mode = "0777";
     }
   ];
 }

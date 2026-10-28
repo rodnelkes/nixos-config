@@ -6,6 +6,9 @@ in
   networking.networkmanager.enable = true;
 
   persist.system.directories = mkIf bupkes.host.features.impermanence [
-    "/etc/NetworkManager/system-connections"
+    {
+      directory = "/etc/NetworkManager/system-connections";
+      mode = "0700";
+    }
   ];
 }

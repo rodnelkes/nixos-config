@@ -143,19 +143,6 @@
       "url": "https://github.com/feel-co/hjem/archive/ac916fbd74489f393eace13ad36e46c780cee273.tar.gz",
       "hash": "sha256-3baDGAqh9WHnXmWUvf/lAuwhY0+yIeNYvGhOcfUg7cw="
     },
-    "impermanence": {
-      "type": "Git",
-      "repository": {
-        "type": "GitHub",
-        "owner": "nix-community",
-        "repo": "impermanence"
-      },
-      "branch": "master",
-      "submodules": false,
-      "revision": "fa627f4c8b8e92f58f58a73d99ee4e1304e64eb2",
-      "url": "https://github.com/nix-community/impermanence/archive/fa627f4c8b8e92f58f58a73d99ee4e1304e64eb2.tar.gz",
-      "hash": "sha256-s0TeXWG5Ci75Y/Hzon0Z7NrN/fG773Rc54/z6oPFszQ="
-    },
     "jj-diffconflicts": {
       "type": "Git",
       "repository": {
@@ -287,6 +274,19 @@
       "url": "https://github.com/BANANASJIM/padctl/archive/fe324c119991918144c01bc92f7aef2187a86a45.tar.gz",
       "hash": "sha256-S66UxHubSLFLn7nxR48KJnLtRqJjyW0MPVaMpXgkmsU=",
       "frozen": true
+    },
+    "preservation": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "nix-community",
+        "repo": "preservation"
+      },
+      "branch": "main",
+      "submodules": false,
+      "revision": "00be7f7dd1a11ae0605386f2272288de7cf33abe",
+      "url": "https://github.com/nix-community/preservation/archive/00be7f7dd1a11ae0605386f2272288de7cf33abe.tar.gz",
+      "hash": "sha256-s/A2rSO2Ndf8Y5yiouesnI/3Zkn9pmVGF2NxFxOUvx8="
     },
     "starship": {
       "type": "Git",

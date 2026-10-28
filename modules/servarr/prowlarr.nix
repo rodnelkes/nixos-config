@@ -4,7 +4,7 @@
   ...
 }:
 let
-  inherit (lib) mkForce mkIf;
+  inherit (lib) mkIf;
 in
 {
   services = {
@@ -23,23 +23,14 @@ in
     bindsTo = [ "netns-vpn.service" ];
     after = [ "netns-vpn.service" ];
 
-    serviceConfig = {
-      # Causes issues with persisted directory
-      DynamicUser = mkForce false;
-      User = "root";
-      Group = "root";
-
-      NetworkNamespacePath = "/var/run/netns/vpn";
-    };
+    serviceConfig.NetworkNamespacePath = "/var/run/netns/vpn";
   };
 
   persist.system.directories = mkIf bupkes.host.features.impermanence [
-    # The default permissions for the folder without persistence
     {
-      directory = "/var/lib/prowlarr";
-      user = "root";
-      group = "root";
-      mode = "0777";
+      directory = "/var/lib/private/prowlarr";
+      configureParent = true;
+      parent.mode = "0700";
     }
   ];
 }

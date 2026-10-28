@@ -22,5 +22,11 @@ in
     };
   };
 
-  persist.system.directories = mkIf bupkes.host.features.impermanence [ "/var/cache/tuigreet" ];
+  persist.system.directories = mkIf bupkes.host.features.impermanence [
+    {
+      directory = "/var/cache/tuigreet";
+      user = "greeter";
+      group = "greeter";
+    }
+  ];
 }
