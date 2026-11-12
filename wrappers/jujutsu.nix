@@ -35,7 +35,7 @@
 
           backends.ssh.program = getExe' openssh "ssh-keygen";
         };
-        git.sign-on-push = true;
+        revsets.git-sign-on-push = "~signed() & mine()";
         ui.show-cryptographic-signatures = true;
 
         snapshot.max-new-file-size = 9870896;
