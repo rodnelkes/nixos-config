@@ -4,8 +4,9 @@ let
   inherit (lib) getExe;
 in
 {
-  system.activationScripts.diff = # bash
+  system.activationScripts.diff.text =
+    # bash
     ''
-      ${getExe dix} --color=always /run/current-system "$systemConfig"
+      ${getExe dix} diff --color=always /run/current-system "$systemConfig"
     '';
 }
