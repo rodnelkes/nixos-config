@@ -12,7 +12,7 @@
 
   options = {
     settings = {
-      mergeFunc = merge.attrs.recursively;
+      merge = merge.attrs.recursively;
       mutators = [
         "/jujutsu"
         "/neovim"

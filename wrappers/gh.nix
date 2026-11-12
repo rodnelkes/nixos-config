@@ -3,11 +3,11 @@
 {
   options = {
     settings = {
-      mergeFunc = merge.attrs.recursively;
+      merge = merge.attrs.recursively;
       mutators = [ "/gh" ];
     };
     hosts = {
-      mergeFunc = merge.attrs.recursively;
+      merge = merge.attrs.recursively;
       mutators = [ "/gh" ];
     };
   };

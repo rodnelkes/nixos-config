@@ -7,11 +7,11 @@
 
   options = {
     settings = {
-      mergeFunc = merge.attrs.recursively;
+      merge = merge.attrs.recursively;
       mutators = [ "/git" ];
     };
     ignoredPaths = {
-      mergeFunc = merge.lists.concat;
+      merge = merge.lists.concat;
       mutators = [ "/direnv" ];
     };
   };
