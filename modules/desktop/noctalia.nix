@@ -11,6 +11,7 @@ let
     last
     genAttrs'
     nameValuePair
+    mkForce
     mkIf
     ;
   inherit (bupkes.wrappers.noctalia.options) wallpapers facePath;
@@ -29,6 +30,8 @@ in
   environment.systemPackages = [ pkgs.xwayland-satellite ];
 
   qt.enable = true;
+
+  systemd.user.services.noctalia.serviceConfig.Type = mkForce "simple";
 
   programs = {
     noctalia = {
