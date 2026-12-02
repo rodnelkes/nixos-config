@@ -4,8 +4,6 @@
 }:
 
 let
-  inherit (builtins) mapAttrs;
-
   lladios = import sources.lladios;
   adios-wrappers = import sources.adios-wrappers { adios = lladios; };
   inherit (lladios.lib) inject importModules;
@@ -13,35 +11,21 @@ let
   root.modules = inject [
     adios-wrappers
     (importModules { directory = ./.; })
+    {
+      sources.options = {
+        catppuccin-nushell.default = sources.catppuccin-nushell;
+        catppuccin-fzf.default = sources.catppuccin-fzf;
+        jj-diffconflicts.default = sources.jj-diffconflicts;
+        kdl-rs.default = sources.kdl-rs;
+        noctalia.default = sources.noctalia;
+      };
+
+      nixpkgs.options = {
+        pkgs.default = pkgs;
+      };
+    }
   ];
 
-  tree = lladios root {
-    options = {
-      "/sources" = {
-        inherit (sources)
-          catppuccin-nushell
-          catppuccin-fzf
-          jj-diffconflicts
-          kdl-rs
-          noctalia
-          ;
-      };
-      "/nixpkgs" = {
-        inherit pkgs;
-      };
-    };
-  };
+  tree = lladios.eval root;
 in
-mapAttrs (
-  _: module:
-  if module ? __functor then
-    {
-      result = module { };
-      options = removeAttrs module.args.options [ "__functor" ];
-      call = { inherit (module) __functor; };
-    }
-  else
-    {
-      options = module.args.options;
-    }
-) tree.modules
+tree.modules

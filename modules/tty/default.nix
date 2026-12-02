@@ -9,7 +9,7 @@ let
   inherit (lib) foldl getExe recursiveUpdate;
   inherit (bupkes.lib) mkSecret;
 
-  git = bupkes.wrappers.git.call {
+  git = bupkes.wrappers.git {
     settings = {
       user = {
         name = bupkes.user.fullName;
@@ -21,7 +21,7 @@ let
     };
   };
 
-  jujutsu = bupkes.wrappers.jujutsu.call {
+  jujutsu = bupkes.wrappers.jujutsu {
     inherit git;
 
     settings = {
@@ -39,7 +39,7 @@ let
     };
   };
 
-  gh = bupkes.wrappers.gh.call {
+  gh = bupkes.wrappers.gh {
     hosts."github.com" = {
       users.${bupkes.user.username} = null;
       user = bupkes.user.username;
