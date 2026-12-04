@@ -1,5 +1,4 @@
 {
-  pkgs,
   lib,
   bupkes,
   ...
@@ -7,8 +6,8 @@
 
 let
   inherit (builtins) listToAttrs;
-  inherit (pkgs) zen-twilight;
   inherit (lib) mkIf;
+  inherit (bupkes.packages) zen-twilight;
 in
 {
 

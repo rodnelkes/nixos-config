@@ -16,6 +16,7 @@ nixosSystem {
     inherit sources;
     bupkes = bupkes // {
       host = bupkes.host // hostVars;
+      packages = import ../../packages { inherit sources pkgs; };
       wrappers = import ../../wrappers { inherit sources pkgs; };
     };
   };

@@ -7,11 +7,11 @@
 let
   inherit (pkgs)
     libusb1
-    padctl
     writeShellScript
     systemd
     ;
   inherit (lib) getExe getExe';
+  inherit (bupkes.packages) padctl;
 in
 {
   environment.systemPackages = [

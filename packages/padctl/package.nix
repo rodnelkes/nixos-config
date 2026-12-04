@@ -1,43 +1,38 @@
 {
   sources,
-  pkgs,
+  callPackage,
+  stdenv,
+  zig_0_15,
   ...
 }:
 let
-  inherit (pkgs) callPackage;
-  inherit (pkgs.stdenv) mkDerivation;
+  inherit (stdenv) mkDerivation;
 
-  zig = pkgs.zig_0_15;
+  zig = zig_0_15;
 in
-{
-  nixpkgs.overlays = [
-    (_final: _prev: {
-      padctl = mkDerivation (finalAttrs: {
-        pname = "padctl";
-        version = "0.1.28";
+mkDerivation (finalAttrs: {
+  pname = "padctl";
+  version = "0.1.28";
 
-        src = sources.padctl.outPath;
+  src = sources.padctl.outPath;
 
-        deps = callPackage ./_build.zig.zon.nix {
-          inherit zig;
-        };
+  deps = callPackage ./_build.zig.zon.nix {
+    inherit zig;
+  };
 
-        nativeBuildInputs = [
-          zig
-        ];
-
-        zigBuildFlags = [
-          "--system"
-          "${finalAttrs.deps}"
-          "-Doptimize=ReleaseFast"
-        ];
-
-        postInstall = ''
-          cp -R ./devices $out/bin
-        '';
-
-        meta.mainProgram = "padctl";
-      });
-    })
+  nativeBuildInputs = [
+    zig
   ];
-}
+
+  zigBuildFlags = [
+    "--system"
+    "${finalAttrs.deps}"
+    "-Doptimize=ReleaseFast"
+  ];
+
+  postInstall = ''
+    cp -R ./devices $out/bin
+  '';
+
+  meta.mainProgram = "padctl";
+})
