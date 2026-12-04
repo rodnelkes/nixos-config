@@ -178,9 +178,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "e1639a57acf3223f86a2849b3f16a68120b5e1c2",
-      "url": "https://github.com/llakala/lladios/archive/e1639a57acf3223f86a2849b3f16a68120b5e1c2.tar.gz",
-      "hash": "sha256-2fwSXg1cDy9EhyHb2aRsK+FLhxHRqhdu91UmAX68qSc="
+      "revision": "57b787b56cd262eb7cc39d3ff7732c0384c4181d",
+      "url": "https://github.com/llakala/lladios/archive/57b787b56cd262eb7cc39d3ff7732c0384c4181d.tar.gz",
+      "hash": "sha256-7OPe3+oXqnTJYKpOA2GT+yf32PAMNo9zPL6ekGsliMI="
     },
     "niri": {
       "type": "Git",
@@ -205,9 +205,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "b4f4b35ea4ed4182505eccf865db8948a79e6c69",
-      "url": "https://github.com/Infinidoge/nix-minecraft/archive/b4f4b35ea4ed4182505eccf865db8948a79e6c69.tar.gz",
-      "hash": "sha256-AAvtS4z4Fis529saQ1+AlD4JrTgQ5n2R7ErNbgKm1e8="
+      "revision": "fcb84e73ad9601b13be72a1f0c47b72306b6de29",
+      "url": "https://github.com/Infinidoge/nix-minecraft/archive/fcb84e73ad9601b13be72a1f0c47b72306b6de29.tar.gz",
+      "hash": "sha256-uW+OtV7QOlT3lmf2Xz5+PHOG1kE0CfBT8w1fg8rACSI="
     },
     "nixos-hardware": {
       "type": "Git",
@@ -244,9 +244,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "32a05d256b6ba0b0302a054fe205fea45c4726db",
-      "url": "https://github.com/noctalia-dev/noctalia/archive/32a05d256b6ba0b0302a054fe205fea45c4726db.tar.gz",
-      "hash": "sha256-2WibsGqOijkE07tNu/WCBwcJ0ZFKJmqxXLu1/BJ0puc="
+      "revision": "2ddbb8b640534d74821305731b39848ed922d26f",
+      "url": "https://github.com/noctalia-dev/noctalia/archive/2ddbb8b640534d74821305731b39848ed922d26f.tar.gz",
+      "hash": "sha256-ALs9IZaPgUSIIUADFcVicxCC1TZwCaqDGbnaW1IbmmU="
     },
     "npins": {
       "type": "Git",
@@ -310,9 +310,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "97727b732476f0eb8a4b92a40f95beea8089ccfc",
-      "url": "https://github.com/0xc000022070/zen-browser-flake/archive/97727b732476f0eb8a4b92a40f95beea8089ccfc.tar.gz",
-      "hash": "sha256-OF7BsE/6FoxHY0GVDVgCIhHHDH3UR7Bs45/Etg4HG4I="
+      "revision": "14997099cea2696c3b2e7a986e48f562739cf07a",
+      "url": "https://github.com/0xc000022070/zen-browser-flake/archive/14997099cea2696c3b2e7a986e48f562739cf07a.tar.gz",
+      "hash": "sha256-rYZ4KHkH0lZ2DwjIs4u0PXpBbghWrs7CzouBMz5zQ/Q="
     }
   },
   "version": 8
