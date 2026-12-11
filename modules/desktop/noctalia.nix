@@ -77,7 +77,7 @@ in
         # kdl
         ''
           binds {
-            Mod {
+            Mod hotkey-overlay-title="Spawn the noctalia launcher" {
                 release { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
             }
           }
