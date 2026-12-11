@@ -186,15 +186,14 @@
       "type": "Git",
       "repository": {
         "type": "GitHub",
-        "owner": "beckend",
+        "owner": "rodnelkes",
         "repo": "niri"
       },
       "branch": "border_colors",
       "submodules": false,
-      "revision": "8f30b89b88bb194fbae65c2a2190b8edccc126f7",
-      "url": "https://github.com/beckend/niri/archive/8f30b89b88bb194fbae65c2a2190b8edccc126f7.tar.gz",
-      "hash": "sha256-xDyPIPxtrmSLEbF4SpOijk+UTfTLisls9j1UqCU/T+U=",
-      "frozen": true
+      "revision": "35662ef313786139d675d103d7f43074ff2d2801",
+      "url": "https://github.com/rodnelkes/niri/archive/35662ef313786139d675d103d7f43074ff2d2801.tar.gz",
+      "hash": "sha256-MErOoa3dIAmD6xpNWNvxuCtOnE+QTtAlfpBCxQXbCvY="
     },
     "nix-minecraft": {
       "type": "Git",
