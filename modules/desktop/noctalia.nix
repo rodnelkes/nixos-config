@@ -73,6 +73,15 @@ in
             honor-xdg-activation-with-invalid-serial
           }
         '';
+      include.noctalia-launcher-keybind =
+        # kdl
+        ''
+          binds {
+            Mod {
+                release { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
+            }
+          }
+        '';
     };
   };
 
