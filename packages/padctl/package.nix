@@ -7,21 +7,18 @@
 }:
 let
   inherit (stdenv) mkDerivation;
-
-  zig = zig_0_15;
 in
 mkDerivation (finalAttrs: {
   pname = "padctl";
   version = "0.1.28";
-
   src = sources.padctl.outPath;
 
-  deps = callPackage ./_build.zig.zon.nix {
-    inherit zig;
+  deps = callPackage ./build.zig.zon.nix {
+    zig = zig_0_15;
   };
 
   nativeBuildInputs = [
-    zig
+    zig_0_15
   ];
 
   zigBuildFlags = [
