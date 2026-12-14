@@ -26,6 +26,8 @@ nixosSystem {
       networking.hostName = hostVars.hostname;
       nixpkgs.hostPlatform.system = hostVars.system;
       system.stateVersion = hostVars.stateVersion;
+
+      environment.variables.NIXPKGS_ALLOW_UNFREE = 1;
       nixpkgs.config.allowUnfree = true;
     }
   ];
