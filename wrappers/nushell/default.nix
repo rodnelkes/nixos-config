@@ -7,6 +7,7 @@ _:
       "/starship"
       "/nushell"
       "/direnv"
+      "/rnk-helper"
     ];
   };
 

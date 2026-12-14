@@ -1,6 +1,7 @@
 {
   sources ? import ../bupkes/npins,
   pkgs ? import sources.nixpkgs { },
+  packages ? import ../packages { inherit sources pkgs; },
 }:
 
 let
@@ -28,6 +29,10 @@ let
 
       nixpkgs.options = inheritOptions {
         inherit pkgs;
+      };
+
+      self.options = inheritOptions {
+        inherit packages;
       };
     }
   ];
