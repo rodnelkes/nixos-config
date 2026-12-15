@@ -39,10 +39,24 @@ writeNuBin "rnkh"
         rebuild "test"
     }
 
-    def "main clean" [] {
+    def "main clean" [--all (-a)] {
         sudo -u $env.SUDO_USER nix-collect-garbage -d
         sudo nix-collect-garbage -d
         rebuild "switch"
+
+        if $all {
+            sudo mkdir /mnt/btrfs
+            sudo mount -o subvolid=5 /dev/mapper/crypted /mnt/btrfs
+
+            ls /mnt/btrfs/old_roots/
+            | get name
+            | each { |subvolume|
+                sudo btrfs subvolume delete -R $subvolume
+            }
+
+            sudo umount /mnt/btrfs
+            sudo rm -rf /mnt/btrfs/
+        }
     }
 
     def "main update" [] {
