@@ -46,7 +46,8 @@ writeNuBin "rnkh"
     }
 
     def "main clean" [] {
-        sudo -u $env.SUDO_USER nix-collect-garbage -d; sudo nix-collect-garbage -d
+        sudo -u $env.SUDO_USER nix-collect-garbage -d
+        sudo nix-collect-garbage -d
     }
 
     def main [] {
