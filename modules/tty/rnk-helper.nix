@@ -1,10 +1,8 @@
 {
-  lib,
   bupkes,
   ...
 }:
 let
-  inherit (lib) getExe;
   inherit (bupkes.host) configDirectory hostname;
   inherit (bupkes.packages) rnk-helper;
   inherit (bupkes.user) username;
@@ -24,7 +22,7 @@ in
       users = [ username ];
       commands = [
         {
-          command = getExe rnk-helper;
+          command = "/run/current-system/sw/bin/rnkh";
           options = [
             "NOPASSWD"
             "SETENV"

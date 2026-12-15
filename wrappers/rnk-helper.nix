@@ -11,14 +11,12 @@
       { inputs }:
       let
         inherit (inputs.nixpkgs.pkgs) writeText;
-        inherit (inputs.nixpkgs.lib) getExe;
-        inherit (inputs.self.packages) rnk-helper;
 
         config =
           writeText "starship-nushell-config"
             # nu
             ''
-              alias rnkh = sudo --preserve-env=RNKH_PROJECT_DIR,RNKH_HOSTNAME ${getExe rnk-helper}
+              alias rnkh = sudo --preserve-env=RNKH_PROJECT_DIR,RNKH_HOSTNAME /run/current-system/sw/bin/rnkh
             '';
       in
       [ config ]
