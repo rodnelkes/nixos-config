@@ -35,6 +35,10 @@ writeNuBin "rnkh"
         rebuild "boot"
     }
 
+    def "main test" [] {
+        rebuild "test"
+    }
+
     def "main clean" [] {
         sudo -u $env.SUDO_USER nix-collect-garbage -d
         sudo nix-collect-garbage -d
@@ -54,6 +58,7 @@ writeNuBin "rnkh"
     }
 
     alias "main b" = main boot
+    alias "main t" = main test
     alias "main c" = main clean
     alias "main u" = main update
     alias "main r" = main repl
