@@ -56,6 +56,7 @@ writeNuBin "rnkh"
     ] {
         let rnkh_project_dir = $project_dir | default $env.RNKH_PROJECT_DIR?
 
+        # Unique to my config
         sudo -u $env.SUDO_USER npins -d $"($rnkh_project_dir)/bupkes/npins" update
         rebuild "boot" --project-dir $project_dir --hostname $hostname
     }
@@ -65,6 +66,7 @@ writeNuBin "rnkh"
     ] {
         let rnkh_project_dir = $project_dir | default $env.RNKH_PROJECT_DIR?
 
+        # Unique to my config
         sudo -u $env.SUDO_USER nix repl -f $"($rnkh_project_dir)/system.nix" --show-trace
     }
 
