@@ -27,22 +27,12 @@ writeNuBin "rnkh"
   }
   # nu
   ''
-    def rebuild [
-        type: string,
-        --project-dir: path,
-        --hostname: string
-    ] {
-        let rnkh_project_dir = $project_dir | default $env.RNKH_PROJECT_DIR?
-        let rnkh_hostname = $hostname | default $env.RNKH_HOSTNAME?
-
-        sudo unbuffer nixos-rebuild $type -f $rnkh_project_dir -A $rnkh_hostname --log-format internal-json --show-trace o+e>| nom --json
+    def rebuild [type: string] {
+        sudo unbuffer nixos-rebuild $type -f $env.RNKH_PROJECT_DIR -A $env.RNKH_HOSTNAME --log-format internal-json --show-trace o+e>| nom --json
     }
 
-    def "main boot" [
-        --project-dir: path,
-        --hostname: string
-    ] {
-        rebuild "boot" --project-dir $project_dir --hostname $hostname
+    def "main boot" [] {
+        rebuild "boot"
     }
 
     def "main clean" [] {
@@ -50,31 +40,17 @@ writeNuBin "rnkh"
         sudo nix-collect-garbage -d
     }
 
-    def "main update" [
-        --project-dir: path,
-        --hostname: string
-    ] {
-        let rnkh_project_dir = $project_dir | default $env.RNKH_PROJECT_DIR?
-
-        # Unique to my config
-        sudo -u $env.SUDO_USER npins -d $"($rnkh_project_dir)/bupkes/npins" update
-        rebuild "boot" --project-dir $project_dir --hostname $hostname
+    def "main update" [] {
+        sudo -u $env.SUDO_USER npins -d $"($env.RNKH_PROJECT_DIR)/bupkes/npins" update
+        rebuild "boot"
     }
 
-    def "main repl" [
-        --project-dir: path
-    ] {
-        let rnkh_project_dir = $project_dir | default $env.RNKH_PROJECT_DIR?
-
-        # Unique to my config
-        sudo -u $env.SUDO_USER nix repl -f $"($rnkh_project_dir)/system.nix" --show-trace
+    def "main repl" [] {
+        sudo -u $env.SUDO_USER nix repl -f $"($env.RNKH_PROJECT_DIR)/system.nix" --show-trace
     }
 
-    def main [
-        --project-dir: path,
-        --hostname: string
-    ] {
-        rebuild "switch" --project-dir $project_dir --hostname $hostname
+    def main [] {
+        rebuild "switch"
     }
 
     alias "main b" = main boot
