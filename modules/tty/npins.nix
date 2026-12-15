@@ -1,8 +1,6 @@
-{ sources, pkgs, ... }:
-
+{ bupkes, ... }:
 let
-  inherit (pkgs) callPackage;
-  npins = callPackage "${sources.npins}/npins.nix" { };
+  inherit (bupkes.packages) npins;
 in
 {
   environment.systemPackages = [ npins ];
