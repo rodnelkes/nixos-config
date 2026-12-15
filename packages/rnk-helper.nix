@@ -54,4 +54,7 @@ writeNuBin "rnkh"
     ] {
         rebuild "switch" --project-dir $project_dir --hostname $hostname
     }
+
+    alias "main b" = main boot
+    alias "main c" = main clean
   ''
