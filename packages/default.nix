@@ -3,9 +3,10 @@
   pkgs ? import sources.nixpkgs { },
 }:
 let
-  inherit (pkgs.lib) callPackageWith;
+  inherit (pkgs) lib;
+  inherit (lib) callPackageWith;
 
-  callPackage = callPackageWith (pkgs // { inherit localPackages sources; });
+  callPackage = callPackageWith (pkgs // { inherit lib localPackages sources; });
 
   localPackages = {
     niri = callPackage ./niri.nix { };
