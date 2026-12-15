@@ -25,24 +25,22 @@ writeNuBin "rnkh"
   }
   # nu
   ''
-    def "main switch" [
+    def rebuild [
+        type: string,
         --project-dir: path,
         --hostname: string
     ] {
         let rnkh_project_dir = $project_dir | default $env.RNKH_PROJECT_DIR?
         let rnkh_hostname = $hostname | default $env.RNKH_HOSTNAME?
 
-        sudo unbuffer nixos-rebuild switch -f $rnkh_project_dir -A $rnkh_hostname --log-format internal-json --show-trace o+e>| nom --json
+        sudo unbuffer nixos-rebuild $type -f $rnkh_project_dir -A $rnkh_hostname --log-format internal-json --show-trace o+e>| nom --json
     }
 
     def "main boot" [
         --project-dir: path,
         --hostname: string
     ] {
-        let rnkh_project_dir = $project_dir | default $env.RNKH_PROJECT_DIR?
-        let rnkh_hostname = $hostname | default $env.RNKH_HOSTNAME?
-
-        sudo unbuffer nixos-rebuild boot -f $rnkh_project_dir -A $rnkh_hostname --log-format internal-json --show-trace o+e>| nom --json
+        rebuild "boot" --project-dir $project_dir --hostname $hostname
     }
 
     def "main clean" [] {
@@ -50,7 +48,10 @@ writeNuBin "rnkh"
         sudo nix-collect-garbage -d
     }
 
-    def main [] {
-        nu $env.CURRENT_FILE --help
+    def main [
+        --project-dir: path,
+        --hostname: string
+    ] {
+        rebuild "switch" --project-dir $project_dir --hostname $hostname
     }
   ''
