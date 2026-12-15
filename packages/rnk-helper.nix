@@ -48,6 +48,16 @@ writeNuBin "rnkh"
         sudo nix-collect-garbage -d
     }
 
+    def "main update" [
+        --project-dir: path,
+        --hostname: string
+    ] {
+        let rnkh_project_dir = $project_dir | default $env.RNKH_PROJECT_DIR?
+
+        sudo -u $env.SUDO_USER npins -d $"($rnkh_project_dir)/bupkes/npins" update
+        rebuild "boot" --project-dir $project_dir --hostname $hostname
+    }
+
     def main [
         --project-dir: path,
         --hostname: string
@@ -57,4 +67,5 @@ writeNuBin "rnkh"
 
     alias "main b" = main boot
     alias "main c" = main clean
+    alias "main u" = main update
   ''
