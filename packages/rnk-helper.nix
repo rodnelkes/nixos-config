@@ -42,7 +42,7 @@ writeNuBin "rnkh"
         let rnkh_project_dir = $project_dir | default $env.RNKH_PROJECT_DIR?
         let rnkh_hostname = $hostname | default $env.RNKH_HOSTNAME?
 
-        sudo unbuffer nixos-rebuild switch -f $rnkh_project_dir -A $rnkh_hostname --log-format internal-json --show-trace o+e>| nom --json
+        sudo unbuffer nixos-rebuild boot -f $rnkh_project_dir -A $rnkh_hostname --log-format internal-json --show-trace o+e>| nom --json
     }
 
     def "main clean" [] {
