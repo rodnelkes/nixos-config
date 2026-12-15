@@ -7,9 +7,10 @@
 }:
 let
   inherit (builtins) listToAttrs;
-  inherit (pkgs) writeText;
+  inherit (pkgs) gcr_4 writeText;
   inherit (lib)
     mkForce
+    mkIf
     concatStrings
     recursiveUpdate
     attrsToList
@@ -76,9 +77,20 @@ in
           enable = true;
           package = niri;
         };
-        ssh.startAgent = mkForce false;
+        ssh = {
+          startAgent = mkForce false;
+          enableAskPassword = true;
+          askPassword = "${gcr_4}/libexec/gcr4-ssh-askpass";
+        };
       };
 
       hj.files.".config/niri/config.kdl".text = parsedSections + parsedIncludes;
+
+      persist.user.directories = mkIf bupkes.host.features.impermanence [
+        {
+          directory = ".local/share/keyrings";
+          mode = "0700";
+        }
+      ];
     };
 }

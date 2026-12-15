@@ -6,6 +6,7 @@ _:
       "/catppuccin"
       "/starship"
       "/nushell"
+      "/gcr"
       "/direnv"
       "/rnk-helper"
     ];
