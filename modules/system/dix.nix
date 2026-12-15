@@ -7,6 +7,6 @@ in
   system.activationScripts.diff.text =
     # bash
     ''
-      ${getExe dix} diff --color=always /run/current-system "$systemConfig"
+      ${getExe dix} diff --full --color=always /run/current-system "$systemConfig"
     '';
 }
