@@ -61,7 +61,7 @@ writeNuBin "rnkh"
     }
 
     def "main repl" [
-        --project-dir: path,
+        --project-dir: path
     ] {
         let rnkh_project_dir = $project_dir | default $env.RNKH_PROJECT_DIR?
 
