@@ -11,7 +11,7 @@ let
   localPackages = {
     niri = callPackage ./niri.nix { };
     npins = callPackage ./npins.nix { };
-    padctl = callPackage ./npins.nix { };
+    padctl = callPackage ./padctl/package.nix { };
     rnk-helper = callPackage ./rnk-helper.nix { };
     zen-twilight = callPackage ./zen-twilight.nix { };
   };
