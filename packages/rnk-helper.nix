@@ -4,6 +4,7 @@
   expect,
   nix-output-monitor,
   nixos-rebuild-ng,
+  npins,
   ...
 }:
 let
@@ -20,6 +21,7 @@ writeNuBin "rnkh"
         expect
         nixos-rebuild-ng
         nix-output-monitor
+        npins
       ]}"
     ];
   }
