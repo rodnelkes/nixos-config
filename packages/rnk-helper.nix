@@ -42,6 +42,7 @@ writeNuBin "rnkh"
     def "main clean" [] {
         sudo -u $env.SUDO_USER nix-collect-garbage -d
         sudo nix-collect-garbage -d
+        rebuild "switch"
     }
 
     def "main update" [] {
