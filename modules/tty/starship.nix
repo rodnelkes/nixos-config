@@ -1,5 +1,4 @@
 {
-  sources,
   pkgs,
   lib,
   bupkes,
@@ -9,9 +8,10 @@
 let
   inherit (builtins) readFile replaceStrings;
   inherit (lib) foldl recursiveUpdate;
+  inherit (pkgs) starship;
   inherit (pkgs.writers) writeTOML;
 
-  jetpackConfig = fromTOML (readFile "${sources.starship}/docs/public/presets/toml/jetpack.toml");
+  jetpackConfig = fromTOML (readFile "${starship.src}/docs/public/presets/toml/jetpack.toml");
 
   starshipJJModule = {
     custom.jj = {

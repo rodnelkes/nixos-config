@@ -287,19 +287,6 @@
       "url": "https://github.com/nix-community/preservation/archive/00be7f7dd1a11ae0605386f2272288de7cf33abe.tar.gz",
       "hash": "sha256-s/A2rSO2Ndf8Y5yiouesnI/3Zkn9pmVGF2NxFxOUvx8="
     },
-    "starship": {
-      "type": "Git",
-      "repository": {
-        "type": "GitHub",
-        "owner": "starship",
-        "repo": "starship"
-      },
-      "branch": "main",
-      "submodules": false,
-      "revision": "735dc45d8c8734e2638c3fe9646a16191f09c67e",
-      "url": "https://github.com/starship/starship/archive/735dc45d8c8734e2638c3fe9646a16191f09c67e.tar.gz",
-      "hash": "sha256-4lPQZK91ejcsFSOFQawZ1O991RjZyzWR1CL52vpkac8="
-    },
     "zen-browser": {
       "type": "Git",
       "repository": {
