@@ -1,5 +1,4 @@
 {
-  sources,
   pkgs,
   lib,
   bupkes,
@@ -20,8 +19,6 @@ let
   inherit (bupkes.lib) mkSecret;
   inherit (bupkes.wrappers.noctalia.options) wallpapers facePath;
 
-  noctalia = import sources.noctalia { inherit pkgs; };
-
   getWallpaperName = filePath: last (split "/" (toString filePath));
   wallpaperSources = genAttrs' wallpapers (
     wallpaper:
@@ -34,8 +31,6 @@ let
   );
 in
 {
-  imports = [ noctalia.nixosModule ];
-
   age.secrets = mkSecret "noctalia-storage-key" "0600" bupkes.user.username;
 
   environment.systemPackages = [ pkgs.xwayland-satellite ];

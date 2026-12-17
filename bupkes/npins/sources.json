@@ -234,19 +234,6 @@
       "url": "https://github.com/NixOS/nixpkgs/archive/0e38b80e89954d74990f056730ca713b6d95cdd6.tar.gz",
       "hash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM="
     },
-    "noctalia": {
-      "type": "Git",
-      "repository": {
-        "type": "GitHub",
-        "owner": "noctalia-dev",
-        "repo": "noctalia"
-      },
-      "branch": "main",
-      "submodules": false,
-      "revision": "eb5fdb2fbfef43e19ff10a534484e714e583844b",
-      "url": "https://github.com/noctalia-dev/noctalia/archive/eb5fdb2fbfef43e19ff10a534484e714e583844b.tar.gz",
-      "hash": "sha256-WxQqawv1izGMi0lyIfLq/+siSynPmP8s6yaB5VqXN44="
-    },
     "npins": {
       "type": "Git",
       "repository": {
