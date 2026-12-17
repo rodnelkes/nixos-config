@@ -37,4 +37,6 @@ in
   "wg-amende-preshared.age".publicKeys = getSystemKeys "amende";
   "wg-bingle-private.age".publicKeys = getSystemKeys "bingle";
   "wg-bingle-preshared.age".publicKeys = getSystemKeys "bingle";
+
+  "noctalia-storage-key.age".publicKeys = userKeys ++ hostKeys;
 }

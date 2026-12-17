@@ -3,17 +3,21 @@
   pkgs,
   lib,
   bupkes,
+  config,
   ...
 }:
 let
-  inherit (builtins) split;
+  inherit (builtins) readFile split;
+  inherit (pkgs.writers) writeTOML;
   inherit (lib)
     last
     genAttrs'
     nameValuePair
     mkForce
     mkIf
+    recursiveUpdate
     ;
+  inherit (bupkes.lib) mkSecret;
   inherit (bupkes.wrappers.noctalia.options) wallpapers facePath;
 
   noctalia = import sources.noctalia { inherit pkgs; };
@@ -23,9 +27,16 @@ let
     wallpaper:
     nameValuePair "Pictures/Wallpapers/${getWallpaperName wallpaper}" { source = toString wallpaper; }
   );
+
+  noctaliaConfig = fromTOML (readFile bupkes.wrappers.noctalia.options.configFile);
+  newNoctaliaConfigFile = writeTOML "settings.toml" (
+    recursiveUpdate noctaliaConfig { storage.key_file = config.age.secrets.noctalia-storage-key.path; }
+  );
 in
 {
   imports = [ noctalia.nixosModule ];
+
+  age.secrets = mkSecret "noctalia-storage-key" "0600" bupkes.user.username;
 
   environment.systemPackages = [ pkgs.xwayland-satellite ];
 
@@ -36,7 +47,7 @@ in
   programs = {
     noctalia = {
       enable = true;
-      package = bupkes.wrappers.noctalia.result;
+      package = bupkes.wrappers.noctalia { configFile = newNoctaliaConfigFile; };
 
       systemd.enable = true;
       recommendedServices.enable = false;
