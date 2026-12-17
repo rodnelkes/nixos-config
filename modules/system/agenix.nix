@@ -1,6 +1,5 @@
 {
   sources,
-  pkgs,
   lib,
   bupkes,
   ...
@@ -8,9 +7,7 @@
 
 let
   inherit (lib) mkIf;
-  inherit (pkgs) callPackage;
-
-  agenix = callPackage "${sources.agenix}/pkgs/agenix.nix" { };
+  inherit (bupkes.packages) agenix;
 
   persistentDevice = "/persistent";
 in

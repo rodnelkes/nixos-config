@@ -9,6 +9,7 @@ let
   callPackage = callPackageWith (pkgs // { inherit lib localPackages sources; });
 
   localPackages = {
+    agenix = callPackage ./agenix.nix { };
     niri = callPackage ./niri.nix { };
     npins = callPackage ./npins.nix { };
     padctl = callPackage ./padctl/package.nix { };
