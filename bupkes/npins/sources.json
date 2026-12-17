@@ -113,9 +113,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "6a4d8dfe4ae5803b9a16c7312cd37376afe2cdcb",
-      "url": "https://github.com/nix-community/disko/archive/6a4d8dfe4ae5803b9a16c7312cd37376afe2cdcb.tar.gz",
-      "hash": "sha256-JmALrym7jFLg1smW4prFfy1QQRjbe61HKHvqlVOuNlk="
+      "revision": "a4a30114d91417e1cb2e211418eb8a952cbfd760",
+      "url": "https://github.com/nix-community/disko/archive/a4a30114d91417e1cb2e211418eb8a952cbfd760.tar.gz",
+      "hash": "sha256-VIwO+hqaTPucB9gInsZNw3VCpLr+irPc+nq6IVZhpAc="
     },
     "flake-compat": {
       "type": "Git",
@@ -204,9 +204,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "ae592bd5774d36cfa7133a88498915a5a597f129",
-      "url": "https://github.com/Infinidoge/nix-minecraft/archive/ae592bd5774d36cfa7133a88498915a5a597f129.tar.gz",
-      "hash": "sha256-+OXmBRjCo5Bmq+RCk/OrN/fQM4EVo+bMg29X3Nk8lJ0="
+      "revision": "8e3f76ea0c3706cdaef792c7056467e564e637e6",
+      "url": "https://github.com/Infinidoge/nix-minecraft/archive/8e3f76ea0c3706cdaef792c7056467e564e637e6.tar.gz",
+      "hash": "sha256-ngNHhfqsNKIMm0EWvp92P6QMStLfl+N3Kqqcqv30j5I="
     },
     "nixos-hardware": {
       "type": "Git",
@@ -230,9 +230,9 @@
       },
       "branch": "nixos-unstable",
       "submodules": false,
-      "revision": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
-      "url": "https://github.com/NixOS/nixpkgs/archive/a349d4b3ce421fa2a68b233bf13609665ebf0884.tar.gz",
-      "hash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y="
+      "revision": "0e38b80e89954d74990f056730ca713b6d95cdd6",
+      "url": "https://github.com/NixOS/nixpkgs/archive/0e38b80e89954d74990f056730ca713b6d95cdd6.tar.gz",
+      "hash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM="
     },
     "noctalia": {
       "type": "Git",
@@ -243,9 +243,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "ff89abd23aac80dfcfb2526b8741d066259fb17e",
-      "url": "https://github.com/noctalia-dev/noctalia/archive/ff89abd23aac80dfcfb2526b8741d066259fb17e.tar.gz",
-      "hash": "sha256-NZYIlTZcO6xKtGzzVaUQIg4oS7UyZ+aA7Yf1aXy9p50="
+      "revision": "eb5fdb2fbfef43e19ff10a534484e714e583844b",
+      "url": "https://github.com/noctalia-dev/noctalia/archive/eb5fdb2fbfef43e19ff10a534484e714e583844b.tar.gz",
+      "hash": "sha256-WxQqawv1izGMi0lyIfLq/+siSynPmP8s6yaB5VqXN44="
     },
     "npins": {
       "type": "Git",
@@ -296,9 +296,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "f4768fd2d00735c064e20266c14d58a28ecf661d",
-      "url": "https://github.com/starship/starship/archive/f4768fd2d00735c064e20266c14d58a28ecf661d.tar.gz",
-      "hash": "sha256-XKOi20hmMco9hy9G9n1PiGmos+sASOsVvJen/9jZP9A="
+      "revision": "735dc45d8c8734e2638c3fe9646a16191f09c67e",
+      "url": "https://github.com/starship/starship/archive/735dc45d8c8734e2638c3fe9646a16191f09c67e.tar.gz",
+      "hash": "sha256-4lPQZK91ejcsFSOFQawZ1O991RjZyzWR1CL52vpkac8="
     },
     "zen-browser": {
       "type": "Git",
@@ -309,9 +309,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "e249e8772f90aaa8b0d7ee44e34ac06ff7c16c95",
-      "url": "https://github.com/0xc000022070/zen-browser-flake/archive/e249e8772f90aaa8b0d7ee44e34ac06ff7c16c95.tar.gz",
-      "hash": "sha256-ZGPSamuinjc4Yjn+0Ai1LQ4h8jsZdImJJ9UvVilYiLo="
+      "revision": "4e50f8583c504ec76f270d7ad481f6e63ada0b30",
+      "url": "https://github.com/0xc000022070/zen-browser-flake/archive/4e50f8583c504ec76f270d7ad481f6e63ada0b30.tar.gz",
+      "hash": "sha256-MjWVhhPcmJ4XR01ZtWt2qhhk7b/wcNjwQWZZK71N4Xk="
     }
   },
   "version": 8
