@@ -28,6 +28,7 @@ writeNuBin "rnkh"
   # nu
   ''
     def rebuild [type: string] {
+        sudo true
         sudo unbuffer nixos-rebuild $type -f $env.RNKH_PROJECT_DIR -A $env.RNKH_HOSTNAME --log-format internal-json --show-trace o+e>| nom --json
     }
 
