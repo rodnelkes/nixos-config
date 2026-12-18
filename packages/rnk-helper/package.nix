@@ -3,6 +3,7 @@
   writers,
   expect,
   nix-output-monitor,
+  nixos-anywhere,
   nixos-rebuild-ng,
   npins,
   ...
@@ -20,6 +21,7 @@ writeNuBin "rnkh"
       ":"
       "${makeBinPath [
         expect
+        nixos-anywhere
         nixos-rebuild-ng
         nix-output-monitor
         npins
