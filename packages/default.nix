@@ -12,7 +12,7 @@ let
     agenix = callPackage ./agenix.nix { };
     niri = callPackage ./niri.nix { };
     padctl = callPackage ./padctl/package.nix { };
-    rnk-helper = callPackage ./rnk-helper.nix { };
+    rnk-helper = callPackage ./rnk-helper/package.nix { };
     zen-twilight = callPackage ./zen-twilight.nix { };
   };
 in
