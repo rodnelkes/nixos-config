@@ -234,19 +234,6 @@
       "url": "https://github.com/NixOS/nixpkgs/archive/0e38b80e89954d74990f056730ca713b6d95cdd6.tar.gz",
       "hash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM="
     },
-    "npins": {
-      "type": "Git",
-      "repository": {
-        "type": "GitHub",
-        "owner": "andir",
-        "repo": "npins"
-      },
-      "branch": "master",
-      "submodules": false,
-      "revision": "4d7756458a203ec16fe2b76febae0be201ad77b9",
-      "url": "https://github.com/andir/npins/archive/4d7756458a203ec16fe2b76febae0be201ad77b9.tar.gz",
-      "hash": "sha256-eUMsm8Zj428XiTAYIRj+EYFxFgD9XqbEz4h5kadrR7c="
-    },
     "padctl": {
       "type": "Git",
       "repository": {

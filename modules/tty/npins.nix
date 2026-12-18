@@ -1,6 +1,6 @@
-{ bupkes, ... }:
+{ pkgs, ... }:
 let
-  inherit (bupkes.packages) npins;
+  inherit (pkgs) npins;
 in
 {
   environment.systemPackages = [ npins ];
