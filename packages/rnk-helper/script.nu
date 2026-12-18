@@ -11,7 +11,7 @@ def "main test" [] {
     rebuild "test"
 }
 
-def "main clean" [--all (-a)] {
+def "main clean" [--all(-a)] {
     sudo -u $env.SUDO_USER nix-collect-garbage -d
     sudo nix-collect-garbage -d
     rebuild "switch"
