@@ -12,7 +12,7 @@ let
   hosts = {
     amende = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILE+GmyhjSsejky9iuZ3UFXIhHgplzvYH7XRDC6bJmao root@amende";
     boobookeys = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKtDEDKhmXloobbC2FRZgfbfVREU94CJn75JFv8eJlMG root@boobookeys";
-    bingle = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFqPanrn4FUbQloNzGd2UMvEs3Yzvy1UHT+yLr5+AMtz root@bingle";
+    bingle = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOnxOZKiAondlYUm5VVztlrUzxnEOLMMGtFFnTWPNEt1 root@bingle";
   };
   installationKey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICqDOSRs002nj3Bhe5vWdi//sEBUyF6J4XiQB2Hk5K2u installation";
 
