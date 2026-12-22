@@ -8,6 +8,7 @@
 let
   inherit (lib) mkIf;
   inherit (bupkes.packages) agenix;
+  inherit (bupkes.host) configDirectory;
 
   persistentDevice = "/persistent";
 in
@@ -16,7 +17,10 @@ in
     (import "${sources.agenix}/modules/age.nix")
   ];
 
-  environment.systemPackages = [ agenix ];
+  environment = {
+    systemPackages = [ agenix ];
+    variables.AGENIX_RULES = "${configDirectory}/bupkes/secrets/agenix-rules.nix";
+  };
 
   age = {
     identityPaths = mkIf bupkes.host.features.impermanence [
