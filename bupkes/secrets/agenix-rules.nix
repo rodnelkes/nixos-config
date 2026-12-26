@@ -30,6 +30,7 @@ in
 
   "user_password.age".publicKeys = allKeys;
 
+  "access-tokens.age".publicKeys = allKeys;
   "github.age".publicKeys = allKeys;
   "allowed-signers.age".publicKeys = allKeys;
 
