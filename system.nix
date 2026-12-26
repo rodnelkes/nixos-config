@@ -1,5 +1,5 @@
 let
-  sources = import ./bupkes/npins;
+  sources = import ./.tack;
   pkgs = import sources.nixpkgs { };
   bupkes = import ./bupkes { inherit sources pkgs bupkes; };
 

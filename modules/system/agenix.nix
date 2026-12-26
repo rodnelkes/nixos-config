@@ -7,18 +7,15 @@
 
 let
   inherit (lib) mkIf;
-  inherit (bupkes.packages) agenix;
-  inherit (bupkes.host) configDirectory;
+  inherit (bupkes.host) configDirectory system;
 
   persistentDevice = "/persistent";
 in
 {
-  imports = [
-    (import "${sources.agenix}/modules/age.nix")
-  ];
+  imports = [ sources.agenix.nixosModules.default ];
 
   environment = {
-    systemPackages = [ agenix ];
+    systemPackages = [ sources.agenix.packages.${system}.default ];
     variables.AGENIX_RULES = "${configDirectory}/bupkes/secrets/agenix-rules.nix";
   };
 

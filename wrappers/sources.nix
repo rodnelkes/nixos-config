@@ -2,9 +2,9 @@
 
 {
   options = {
-    catppuccin-nushell.type = types.attrs;
-    catppuccin-fzf.type = types.attrs;
-    jj-diffconflicts.type = types.attrs;
-    kdl-rs.type = types.attrs;
+    catppuccin-nushell.type = types.string;
+    catppuccin-fzf.type = types.string;
+    jj-diffconflicts.type = types.string;
+    kdl-rs.type = types.string;
   };
 }

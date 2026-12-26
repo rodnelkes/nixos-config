@@ -2,7 +2,7 @@
 let
   inherit (builtins) readFile;
 
-  kdlSrc = inputs.sources.kdl-rs.outPath;
+  kdlSrc = inputs.sources.kdl-rs;
   kdlLspCargoTOML = fromTOML (readFile "${kdlSrc}/tools/kdl-lsp/Cargo.toml");
 in
 rustPlatform.buildRustPackage {

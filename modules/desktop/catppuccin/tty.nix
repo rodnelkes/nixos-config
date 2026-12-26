@@ -8,9 +8,7 @@ let
     ;
 
   theme = filter (item: item != [ ]) (
-    split " " (
-      replaceStrings [ "\n" ] [ "" ] (readFile "${sources.catppuccin-tty.outPath}/themes/mocha.txt")
-    )
+    split " " (replaceStrings [ "\n" ] [ "" ] (readFile "${sources.catppuccin-tty}/themes/mocha.txt"))
   );
 in
 {

@@ -22,7 +22,7 @@ let
   );
 in
 {
-  imports = [ (import "${sources.disko}/module.nix") ];
+  imports = [ sources.disko.nixosModules.default ];
 
   disko.devices.disk.main = {
     type = "disk";

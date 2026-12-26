@@ -11,8 +11,8 @@
       { inputs }:
       let
         inherit (inputs.nixpkgs.pkgs) writeText;
-        catppuccinNushell = inputs.sources.catppuccin-nushell.outPath;
-        catppuccinFzf = inputs.sources.catppuccin-fzf.outPath;
+        catppuccinNushell = inputs.sources.catppuccin-nushell;
+        catppuccinFzf = inputs.sources.catppuccin-fzf;
 
         config =
           writeText "nushell-catppuccin-mocha"

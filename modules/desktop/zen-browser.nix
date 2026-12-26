@@ -1,4 +1,5 @@
 {
+  sources,
   lib,
   bupkes,
   ...
@@ -7,11 +8,11 @@
 let
   inherit (builtins) listToAttrs;
   inherit (lib) mkIf;
-  inherit (bupkes.packages) zen-twilight;
+  inherit (bupkes.host) system;
 in
 {
 
-  environment.systemPackages = [ zen-twilight ];
+  environment.systemPackages = [ sources.zen-browser.packages.${system}.twilight ];
 
   programs.niri.settings = {
     window-rule =

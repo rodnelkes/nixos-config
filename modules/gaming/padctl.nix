@@ -1,4 +1,5 @@
 {
+  sources,
   pkgs,
   lib,
   bupkes,
@@ -10,8 +11,10 @@ let
     writeShellScript
     systemd
     ;
-  inherit (lib) getExe getExe';
-  inherit (bupkes.packages) padctl;
+  inherit (lib) getExe';
+  inherit (bupkes.host) system;
+
+  padctl = sources.padctl.packages.${system}.default;
 in
 {
   environment.systemPackages = [
@@ -34,14 +37,14 @@ in
       Type = "oneshot";
       RemainAfterExit = true;
       ExecStart = writeShellScript "padctl-installer-start" ''
-        ${getExe padctl} install --no-user-service
+        ${getExe' padctl "padctl"} install --no-user-service
 
         ${getExe' systemd "systemctl"} --machine=${bupkes.user.username}@.host --user enable --now padctl
       '';
       ExecStop = writeShellScript "padctl-installer-stop" ''
         ${getExe' systemd "systemctl"} --machine=${bupkes.user.username}@.host --user disable --now padctl
 
-        ${getExe padctl} uninstall
+        ${getExe' padctl "padctl"} uninstall
       '';
     };
   };

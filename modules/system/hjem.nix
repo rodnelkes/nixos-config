@@ -6,12 +6,10 @@
 }:
 let
   inherit (lib) mkAliasOptionModule;
-
-  hjem = import sources.hjem { };
 in
 {
   imports = [
-    hjem.nixosModules.default
+    sources.hjem.nixosModules.default
     (mkAliasOptionModule [ "hj" ] [ "hjem" "users" bupkes.user.username ])
   ];
 

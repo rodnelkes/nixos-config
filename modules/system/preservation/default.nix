@@ -13,7 +13,7 @@ let
 in
 {
   imports = [
-    (import "${sources.preservation}/module.nix")
+    sources.preservation.nixosModules.default
   ]
   ++
     concatMap

@@ -20,13 +20,12 @@ let
     ;
   inherit (lib) mkIf;
 
-  nix-minecraft = import sources.nix-minecraft;
   java = javaPackages.compiler.temurin-bin.jre-25;
 in
 {
-  imports = [ nix-minecraft.nixosModules.minecraft-servers ];
+  imports = [ sources.nix-minecraft.nixosModules.minecraft-servers ];
 
-  nixpkgs.overlays = [ nix-minecraft.overlay ];
+  nixpkgs.overlays = [ sources.nix-minecraft.overlay ];
 
   networking.firewall.allowedUDPPorts = [ 19132 ];
 

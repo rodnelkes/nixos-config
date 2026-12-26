@@ -1,4 +1,5 @@
 {
+  sources,
   pkgs,
   lib,
   bupkes,
@@ -17,7 +18,7 @@ let
     ;
   inherit (lib.options) mkOption;
   inherit (lib.types) attrsOf submodule lines;
-  inherit (bupkes.packages) niri;
+  inherit (bupkes.host) system;
 
   sections = [
     "input"
@@ -75,7 +76,7 @@ in
       programs = {
         niri = {
           enable = true;
-          package = niri;
+          package = sources.niri.packages.${system}.default;
         };
         ssh = {
           startAgent = mkForce false;

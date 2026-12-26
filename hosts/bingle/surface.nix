@@ -1,7 +1,7 @@
 { sources, pkgs, ... }:
 
 {
-  imports = [ (import "${sources.nixos-hardware}/microsoft/surface/surface-pro-intel") ];
+  imports = [ sources.nixos-hardware.nixosModules.microsoft-surface-pro-intel ];
 
   hardware.microsoft-surface.kernelVersion = "stable";
 

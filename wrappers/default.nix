@@ -1,5 +1,5 @@
 {
-  sources ? import ../bupkes/npins,
+  sources ? import ../.tack,
   pkgs ? import sources.nixpkgs { },
 }:
 

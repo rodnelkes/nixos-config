@@ -2,5 +2,5 @@
 
 vimUtils.buildVimPlugin {
   name = "jj-diffconflicts";
-  src = inputs.sources.jj-diffconflicts.outPath;
+  src = inputs.sources.jj-diffconflicts;
 }
