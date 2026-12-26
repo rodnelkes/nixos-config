@@ -22,7 +22,6 @@ let
           catppuccin-fzf
           jj-diffconflicts
           kdl-rs
-          noctalia
           ;
       };
 
