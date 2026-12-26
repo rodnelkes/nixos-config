@@ -5,5 +5,6 @@
     source = ./ckb-next.conf;
     type = "copy";
     permissions = "0644";
+    clobber = true;
   };
 }
