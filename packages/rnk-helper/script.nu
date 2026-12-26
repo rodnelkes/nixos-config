@@ -32,7 +32,10 @@ def "main clean" [--all(-a)] {
 }
 
 def "main update" [] {
-    sudo -u $env.SUDO_USER npins -d $"($env.RNKH_PROJECT_DIR)/bupkes/npins" update
+    do --env {
+        cd $env.RNKH_PROJECT_DIR
+        sudo -u $env.SUDO_USER tack update
+    }
     rebuild "boot"
 }
 

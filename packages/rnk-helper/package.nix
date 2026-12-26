@@ -5,7 +5,7 @@
   nix-output-monitor,
   nixos-anywhere,
   nixos-rebuild-ng,
-  npins,
+  tack,
   ...
 }:
 let
@@ -24,7 +24,7 @@ writeNuBin "rnkh"
         nixos-anywhere
         nixos-rebuild-ng
         nix-output-monitor
-        npins
+        tack
       ]}"
     ];
   }
