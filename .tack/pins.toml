@@ -120,7 +120,6 @@ url = "github:NixOS/nixos-hardware/master"
 
 [inputs.padctl]
 url = "github:BANANASJIM/padctl/main"
-frozen = "fe324c119991918144c01bc92f7aef2187a86a45"
 
 [inputs.preservation]
 url = "github:nix-community/preservation/main"

@@ -210,9 +210,9 @@
     "type": "github",
     "owner": "BANANASJIM",
     "repo": "padctl",
-    "rev": "fe324c119991918144c01bc92f7aef2187a86a45",
-    "narHash": "sha256-S66UxHubSLFLn7nxR48KJnLtRqJjyW0MPVaMpXgkmsU=",
-    "lastModified": 1789250180,
+    "rev": "0ffe52574a411c24c84646c31b923c9fb0411523",
+    "narHash": "sha256-jqvT+FZiqPpU3PcVvhm/tP0Pq8ZPIWK6q3VsD1Ihc/8=",
+    "lastModified": 1797301152,
     "public": true
   },
   "preservation": {
