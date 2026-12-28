@@ -35,8 +35,6 @@ in
 
   environment.systemPackages = [ pkgs.xwayland-satellite ];
 
-  qt.enable = true;
-
   systemd.user.services.noctalia.serviceConfig.Type = mkForce "simple";
 
   programs = {
