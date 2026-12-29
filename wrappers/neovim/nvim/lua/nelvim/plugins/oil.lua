@@ -15,6 +15,10 @@ require("oil").setup({
 		end,
 		win_options = {},
 	},
+
+	confirmation = {
+		border = "rounded",
+	},
 })
 
 vim.keymap.set("n", "<leader>p", "<CMD>Oil<CR>", { desc = "Open parent directory" })
