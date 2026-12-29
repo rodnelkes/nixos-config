@@ -18,3 +18,21 @@ require("oil").setup({
 })
 
 vim.keymap.set("n", "<leader>p", "<CMD>Oil<CR>", { desc = "Open parent directory" })
+
+local oil_clipboard_group = vim.api.nvim_create_augroup("OilClipboard", { clear = true })
+
+vim.api.nvim_create_autocmd("BufEnter", {
+	group = oil_clipboard_group,
+	pattern = "oil://*",
+	callback = function()
+		vim.opt.clipboard = ""
+	end,
+})
+
+vim.api.nvim_create_autocmd("BufLeave", {
+	group = oil_clipboard_group,
+	pattern = "oil://*",
+	callback = function()
+		vim.opt.clipboard = "unnamedplus"
+	end,
+})
