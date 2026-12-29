@@ -1,13 +1,18 @@
-{ sources, ... }:
+{ pkgs, ... }:
 let
   theme = "catppuccin-mocha-mauve";
+
+  catppuccin-kvantum = pkgs.catppuccin-kvantum.override {
+    accent = "mauve";
+    variant = "mocha";
+  };
 in
 {
   hj.files = {
-    ".config/Kvantum/${theme}".source = "${sources.catppuccin-kvantum}/themes/${theme}";
+    ".config/Kvantum/${theme}".source = "${catppuccin-kvantum}/share/Kvantum/${theme}";
     ".config/Kvantum/kvantum.kvconfig".text = ''
       [General]
-      theme=catppuccin-mocha-mauve
+      theme=${theme}
     '';
   };
 }

@@ -71,10 +71,6 @@ url = "github:ryantm/agenix/main"
 url = "github:catppuccin/fzf/main"
 type = "fetch"
 
-[inputs.catppuccin-kvantum]
-url = "github:catppuccin/kvantum/main"
-type = "fetch"
-
 [inputs.catppuccin-limine]
 url = "github:catppuccin/limine/main"
 type = "fetch"

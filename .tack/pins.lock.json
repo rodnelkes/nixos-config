@@ -3,7 +3,6 @@
     "adios-wrappers": "github:llakala/adios-wrappers/main",
     "agenix": "github:ryantm/agenix/main",
     "catppuccin-fzf": "github:catppuccin/fzf/main",
-    "catppuccin-kvantum": "github:catppuccin/kvantum/main",
     "catppuccin-limine": "github:catppuccin/limine/main",
     "catppuccin-nushell": "github:catppuccin/nushell/main",
     "catppuccin-tty": "github:catppuccin/tty/main",
@@ -49,19 +48,6 @@
     "archive": {
       "hash": "sha256-/svYLrXIkKFXGYodpWc5+v4rz+/QJWyQBG1YLsZbriw=",
       "outHash": "sha256-WNFK5SA5gjqkQNjXteR329WuufhYr6dD1IZLGjaFq5c="
-    },
-    "public": true
-  },
-  "catppuccin-kvantum": {
-    "type": "github",
-    "owner": "catppuccin",
-    "repo": "kvantum",
-    "rev": "71105d224fef95dd023691303477ce3eea487457",
-    "narHash": "sha256-gcvCVZjVbj5fRZWaM+mZTwH/g158MH36JmMuMgCBuqQ=",
-    "lastModified": 1766847381,
-    "archive": {
-      "hash": "sha256-8r1XP411AMZf1p4WKbO88+ujRoEkuB8dEtVLL13aGgw=",
-      "outHash": "sha256-CZMotQHgBY4AmUwCif3Js/mujR4fGWPj8kfzRiIfJDw="
     },
     "public": true
   },
