@@ -9,6 +9,9 @@ require("catppuccin").setup({
 			BlinkCmpDoc = { bg = colors.base },
 			BlinkCmpDocBorder = { bg = colors.base, fg = colors.blue },
 			BlinkCmpDocSeparator = { bg = colors.base },
+			NormalFloat = { bg = "NONE" },
+			FloatBorder = { bg = "NONE", fg = colors.blue },
+			FloatTitle = { bg = "NONE", fg = colors.yellow, bold = true },
 		}
 	end,
 
