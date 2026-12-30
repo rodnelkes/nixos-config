@@ -12,7 +12,7 @@
         inherit (inputs.nixpkgs.pkgs) writeText runCommand starship;
         inherit (inputs.nixpkgs.lib) getExe;
 
-        config = writeText "starship-nushell-config" ''
+        config = writeText "starship-nushell-config.nu" ''
           use ${
             runCommand "starship-nushell-config.nu" { } ''
               ${getExe starship} init nu >> "$out"

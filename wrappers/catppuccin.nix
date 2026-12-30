@@ -15,7 +15,7 @@
         catppuccinFzf = inputs.sources.catppuccin-fzf;
 
         config =
-          writeText "nushell-catppuccin-mocha"
+          writeText "nushell-catppuccin-mocha.nu"
             # nu
             ''
               source ${catppuccinNushell}/themes/catppuccin_mocha.nu

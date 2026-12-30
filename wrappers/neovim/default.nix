@@ -46,7 +46,7 @@
         inherit (inputs.nixpkgs.pkgs) writeText;
 
         config =
-          writeText "neovim-nushell-config"
+          writeText "neovim-nushell-config.nu"
             # nu
             ''
               alias vjj = vi +"J" +"bw #"

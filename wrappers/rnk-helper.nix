@@ -13,7 +13,7 @@
         inherit (inputs.nixpkgs.pkgs) writeText;
 
         config =
-          writeText "starship-nushell-config"
+          writeText "starship-nushell-config.nu"
             # nu
             ''
               alias rnkh = sudo --preserve-env=RNKH_PROJECT_DIR,RNKH_HOSTNAME /run/current-system/sw/bin/rnkh

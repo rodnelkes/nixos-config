@@ -13,7 +13,7 @@
         inherit (inputs.nixpkgs.lib) getExe';
 
         config =
-          writeText "direnv-nushell-config"
+          writeText "direnv-nushell-config.nu"
             # nu
             ''
               # https://www.nushell.sh/cookbook/direnv.html#configuring-direnv-in-nushell
