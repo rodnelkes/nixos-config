@@ -9,6 +9,7 @@ _:
       "/gcr"
       "/direnv"
       "/rnk-helper"
+      "/neovim"
     ];
   };
 

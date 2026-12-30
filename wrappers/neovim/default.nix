@@ -39,5 +39,20 @@
         merge-tool-edits-conflict-markers = true;
       };
     };
+
+    "/nushell".sourceFiles = promise (
+      { inputs }:
+      let
+        inherit (inputs.nixpkgs.pkgs) writeText;
+
+        config =
+          writeText "neovim-nushell-config"
+            # nu
+            ''
+              alias vjj = vi +"J" +"bw #"
+            '';
+      in
+      [ config ]
+    );
   };
 }
