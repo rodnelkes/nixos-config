@@ -1,5 +1,1 @@
-require("lualine").setup({
-	options = {
-		theme = "catppuccin-nvim",
-	},
-})
+require("lualine").setup()
