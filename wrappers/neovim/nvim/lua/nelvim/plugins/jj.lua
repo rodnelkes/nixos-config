@@ -1,1 +1,1 @@
-require("jj").setup({})
+require("jj").setup()
