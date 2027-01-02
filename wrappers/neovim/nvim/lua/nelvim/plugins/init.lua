@@ -1,6 +1,5 @@
 local plugins = {
 	"catppuccin",
-	"treesitter",
 	"lualine",
 	"oil",
 	"undotree",
